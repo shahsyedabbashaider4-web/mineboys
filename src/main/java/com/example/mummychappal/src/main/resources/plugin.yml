@@ -1,0 +1,13 @@
+name: MummyChappal
+version: 1.0.0
+main: com.example.mummychappal.MummyChappal
+api-version: "1.21"
+commands:
+  chappal:
+    description: Send a chappal flying at a player
+    usage: /chappal <player>
+    permission: mummychappal.use
+permissions:
+  mummychappal.use:
+    description: Allows using /chappal
+    default: true
